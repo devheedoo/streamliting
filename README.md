@@ -2,6 +2,10 @@
 
 [Streamlit](https://streamlit.io/)으로 만든 **채팅 UI** 예제입니다. 모델·API 없이 레이아웃(`st.chat_message`, `st.chat_input`)과 세션 상태만 사용합니다.
 
+## 미리보기
+
+![Streamlit chat UI](docs/images/chat-ui.png)
+
 ## 요구 사항
 
 - Python **3.13** 이상
